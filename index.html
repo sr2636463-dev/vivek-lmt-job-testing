@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Enterprise | Your Ultimate Career Success Portal</title>
+    <meta name="description" content="Prepare for your dream job with Vivek Enterprise. Job listings, Aptitude, DSA, Technical interview prep, and company-specific resources.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/your-font-awesome-kit.js" crossorigin="anonymous"></script>
+</head>
+<body class="dark-theme">
+    <nav class="navbar" id="main-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">Vivek<span> Enterprise</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#jobs">Jobs</a></li>
+                <li><a href="#prep">Preparation</a></li>
+                <li><a href="#companies">Companies</a></li>
+                <li><a href="#dsa-sheet">DSA Sheet</a></li>
+            </ul>
+            <div class="nav-auth">
+                <button id="login-btn" class="btn btn-secondary">Login</button>
+                <button id="signup-btn" class="btn btn-primary">Sign Up</button>
+            </div>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Content will be dynamically loaded or section-based -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="animate-up">Master Your Career Journey</h1>
+                <p class="animate-up delay-1">The all-in-one platform for job searching, DSA mastery, and technical interview preparation.</p>
+                <div class="hero-actions animate-up delay-2">
+                    <a href="#jobs" class="btn btn-primary btn-lg">Explore Jobs</a>
+                    <a href="#dsa-sheet" class="btn btn-outline btn-lg">Start DSA Prep</a>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade">
+                <img src="hero.png" alt="Career Journey Visual" style="width: 100%; height: 100%; object-fit: contain; border-radius: 20px; z-index: 5; position: relative;">
+                <div class="glass-card-float">
+                    <div class="stat-item">
+                        <span class="stat-val" style="display: block; font-size: 1.5rem; font-weight: 700; color: var(--primary-light);">1000+</span>
+                        <span class="stat-label" style="font-size: 0.8rem; color: var(--text-muted);">Jobs Posted</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-val" style="display: block; font-size: 1.5rem; font-weight: 700; color: var(--secondary);">500+</span>
+                        <span class="stat-label" style="font-size: 0.8rem; color: var(--text-muted);">DSA Problems</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Content Area -->
+        <div id="app-content">
+            <!-- Sections will be injected/shown here -->
+        </div>
+    </main>
+
+    <!-- Auth Modals -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-modal">&times;</span>
+            <div id="login-form-container">
+                <h2>Welcome Back</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" placeholder="••••••••" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Login</button>
+                </form>
+                <p class="auth-switch">Don't have an account? <a href="#" id="switch-to-signup">Sign Up</a></p>
+            </div>
+            <div id="signup-form-container" class="hidden">
+                <h2>Create Account</h2>
+                <form id="signup-form">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" placeholder="Create a password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Register</button>
+                </form>
+                <p class="auth-switch">Already have an account? <a href="#" id="switch-to-login">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <a href="#" class="logo">Vivek<span> Enterprise</span></a>
+                <p>Empowering students and professionals to land their dream jobs with structured preparation.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#jobs">Jobs</a></li>
+                    <li><a href="#dsa-sheet">DSA sheet</a></li>
+                    <li><a href="#prep">Preparation</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <!-- Icons -->
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Vivek Enterprise. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
